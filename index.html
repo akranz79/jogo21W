@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Casino Blackjack</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>♣ BLACKJACK ♣</h1>
+        </header>
+
+        <div class="status-bar">
+            <span id="stats">Vitórias: 0 | Derrotas: 0 | Empates: 0</span>
+            <span id="level" class="rank">Patente: Iniciante</span>
+            <span id="wallet" class="money">Saldo: R$ 100</span>
+        </div>
+
+        <main class="mesa">
+            <div class="area dealer">
+                <h2>Dealer</h2>
+                <div id="cards-dealer" class="cards-container"></div>
+                <div id="score-dealer">Score: ?</div>
+            </div>
+
+            <div class="area jogador">
+                <h2 id="player-name">Jogador</h2>
+                <div id="cards-jogador" class="cards-container"></div>
+                <div id="score-jogador">Score: 0</div>
+            </div>
+        </main>
+
+        <div class="controles">
+            <button id="btn-aposta">APOSTAR</button>
+            <button id="btn-pedir" disabled>HIT (Pedir)</button>
+            <button id="btn-parar" disabled>STAND (Parar)</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
